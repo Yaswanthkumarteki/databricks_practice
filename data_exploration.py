@@ -17,7 +17,7 @@ spark.sql("show schemas in samples").display()
 
 # COMMAND ----------
 
-spark.sql("describe extended samples.tpch.customer").display()
+spark.sql("describe history samples.tpch.customer").display()
 
 # COMMAND ----------
 
